@@ -1,0 +1,289 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorenson Impact Institute Investing Club//UU Academic Calendar 2026-27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UU Academic Calendar 2026-27
+X-WR-TIMEZONE:America/Denver
+
+BEGIN:VEVENT
+UID:uu-fall-classes-begin@siic
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:🎓 Fall 2026 — Classes Begin
+DESCRIPTION:First day of Fall Semester 2026 classes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-last-add-no-code@siic
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Fall 2026 — Last Day to Add Without Permission Code
+DESCRIPTION:Last day to add a class without a permission code. Also last day to waitlist.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-last-add-drop@siic
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Fall 2026 — Last Day to Add/Drop/Audit
+DESCRIPTION:Last day to add, drop, audit, and elect CR/NC. Also tuition payment due and deadline to apply for graduation.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-labor-day@siic
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:🏖️ Labor Day Holiday — No Classes
+DESCRIPTION:University closed for Labor Day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-census@siic
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Fall 2026 — Census Deadline
+DESCRIPTION:Census deadline for Fall Semester 2026.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-break@siic
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261019
+SUMMARY:🍂 Fall Break — No Classes (Oct 10–18)
+DESCRIPTION:Fall break. No classes Saturday October 10 through Sunday October 18.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-midterm-grading@siic
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261030
+SUMMARY:Fall 2026 — Optional Midterm Grading Period (Oct 19–29)
+DESCRIPTION:Optional midterm grading period for Fall Semester 2026.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-last-withdraw@siic
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Fall 2026 — Last Day to Withdraw from Classes
+DESCRIPTION:Last day to withdraw from Fall 2026 classes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-open-enrollment@siic
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Fall 2026 — Open Enrollment Begins (Spring 2027)
+DESCRIPTION:Open enrollment for Spring 2027 begins.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-last-reverse-crnc@siic
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Fall 2026 — Last Day to Reverse CR/NC Option
+DESCRIPTION:Last day to reverse CR/NC option for Fall 2026.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-classes-end@siic
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Fall 2026 — Last Day of Classes
+DESCRIPTION:Last day of Fall Semester 2026 classes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-reading-day@siic
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Fall 2026 — Reading Day
+DESCRIPTION:Reading day before final exams.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-finals@siic
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261219
+SUMMARY:📝 Fall 2026 — Final Exam Period (Dec 14–18)
+DESCRIPTION:Final exam period for Fall Semester 2026.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-grades-due@siic
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Fall 2026 — Grades Due
+DESCRIPTION:Fall 2026 grades due from faculty.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-holiday-recess@siic
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270111
+SUMMARY:🎄 Holiday Recess — No Classes (Dec 19–Jan 10)
+DESCRIPTION:University holiday recess. No classes from Saturday December 19 through Sunday January 10.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-classes-begin@siic
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🎓 Spring 2027 — Classes Begin
+DESCRIPTION:First day of Spring Semester 2027 classes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-last-add-no-code@siic
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Spring 2027 — Last Day to Add Without Permission Code
+DESCRIPTION:Last day to add a class without a permission code. Also last day to waitlist.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-mlk@siic
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:✊ MLK Jr. Day Holiday — No Classes
+DESCRIPTION:University closed for Martin Luther King Jr. Day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-last-add-drop@siic
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Spring 2027 — Last Day to Add/Drop/Audit
+DESCRIPTION:Last day to add, drop, audit, and elect CR/NC. Also tuition payment due and deadline to apply for graduation.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-census@siic
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Spring 2027 — Census Deadline
+DESCRIPTION:Census deadline for Spring Semester 2027.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-presidents-day@siic
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🏛️ Presidents Day Holiday — No Classes
+DESCRIPTION:University closed for Presidents Day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-midterm-grading@siic
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270312
+SUMMARY:Spring 2027 — Optional Midterm Grading Period (Mar 1–11)
+DESCRIPTION:Optional midterm grading period for Spring Semester 2027.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-last-withdraw@siic
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Spring 2027 — Last Day to Withdraw from Classes
+DESCRIPTION:Last day to withdraw from Spring 2027 classes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-break@siic
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270315
+SUMMARY:🌴 Spring Break — No Classes (Mar 6–14)
+DESCRIPTION:Spring break. No classes Saturday March 6 through Sunday March 14.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-last-reverse-crnc@siic
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Spring 2027 — Last Day to Reverse CR/NC Option
+DESCRIPTION:Last day to reverse CR/NC option for Spring 2027.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-classes-end@siic
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Spring 2027 — Last Day of Classes
+DESCRIPTION:Last day of Spring Semester 2027 classes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-reading-day@siic
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Spring 2027 — Reading Day
+DESCRIPTION:Reading day before final exams.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-finals@siic
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270506
+SUMMARY:📝 Spring 2027 — Final Exam Period (Apr 29–May 5)
+DESCRIPTION:Final exam period for Spring Semester 2027.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-commencement@siic
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:🎓 University Commencement & Convocation (May 6–7)
+DESCRIPTION:University of Utah Commencement and Convocation Exercises.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-grades-due@siic
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Spring 2027 — Grades Due
+DESCRIPTION:Spring 2027 grades due from faculty.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-reg-available@siic
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:Fall 2026 — Class Schedule & Registration Dates Available
+DESCRIPTION:Fall 2026 class schedule and registration dates become available.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-fall-reg-begin@siic
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Fall 2026 — Registration Begins
+DESCRIPTION:Registration for Fall 2026 begins.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-reg-available@siic
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Spring 2027 — Class Schedule & Registration Dates Available
+DESCRIPTION:Spring 2027 class schedule and registration dates become available.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-spring-reg-begin@siic
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Spring 2027 — Registration Begins
+DESCRIPTION:Registration for Spring 2027 begins.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:uu-thanksgiving@siic
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261130
+SUMMARY:🦃 Thanksgiving Break — No Classes (Nov 26–29)
+DESCRIPTION:Thanksgiving break. No classes Thursday November 26 through Sunday November 29.
+END:VEVENT
+
+END:VCALENDAR
